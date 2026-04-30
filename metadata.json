@@ -1,0 +1,6 @@
+{
+  "name": "SynthSnake",
+  "description": "A high-performance neon Snake game integrated with a synthwave music player. Play to the beat in a dark, glowing cyberpunk environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
